@@ -6,6 +6,15 @@ Sample Response:
 {"events":[{"event_id":1213,"event_name":"Asians Collaborating Together Conference (ACT)","event_time":"2015-04-04T14:00:00.000Z","event_desc_short":"Conference. Come join us!","event_desc_long":"One of the biggest needs that our group has identified, is the need for leadership development within our community.  It is with excitement that we are announcing our second annual leadership focused conference called Asians Collaborating Together (ACT) C","event_recur":0,"loc_info":{"location_id":1,"name":"Ethnic Cultural Center","address":"1234 Some Ave NE, Seattle, WA 92101","lat":47.66,"log":-122.31}}]}
 ```
 
+##Get a list of events for today
+`GET` `/events_today`
+
+Sample Response:
+```
+{"events":[{"event_id":1213,"event_name":"Asians Collaborating Together Conference (ACT)","event_time":"2015-04-04T14:00:00.000Z","event_desc_short":"Conference. Come join us!","event_desc_long":"One of the biggest needs that our group has identified, is the need for leadership development within our community.  It is with excitement that we are announcing our second annual leadership focused conference called Asians Collaborating Together (ACT) C","event_recur":0,"loc_info":{"location_id":1,"name":"Ethnic Cultural Center","address":"1234 Some Ave NE, Seattle, WA 92101","lat":47.66,"log":-122.31}}]}
+```
+
+
 ## Get a list of all organizations
 `GET` `/organizations`
 
