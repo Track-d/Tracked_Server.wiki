@@ -30,3 +30,12 @@ Sample Response:
 ```
 {"organizations":[{"org_id":563,"name":"Advertising Club","user_name":"ad_club","email":"uwadaclub@uw.edu","website":null,"facebook":null,"org_desc":"The purpose of Ad Club is for all UW students, who are interested in \nthe advertising field, to learn more about the advertising industry, create portfolios together, and gain experience working on advertising campaigns. ","approved":1,"loc_info":{"location_id":1321,"name":"East Asia Library","address":"322 Gowen Hall\nSeattle, WA, 98105","lat":47.66,"log":-122.3}}]}
 ```
+
+##Post event
+`POST` `/post_event`
+`Content-Type`:`application/json`
+
+Sample post json:
+```
+{"Data" :[{"event_id":"274", "event_name": "test_event_insert"(......other fields, comma separated)}]}
+```
